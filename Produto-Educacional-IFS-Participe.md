@@ -4,6 +4,8 @@
 
 Trata-se de uma Aplicação web responsiva desenvolvida no âmbito do Programa de Mestrado em Educação Profissional e Tecnológica. A aplicação permite aos estudantes dialogar e submeter suas sugestões e reinvindicações, em um espaço virtual e dialógico, a partir do qual subsidiará a gestão escolar tanto no processo de elaboração quanto na revisão do Plano de Desenvolvimento Institucional (PDI).
 
+Para informações sobre disponibilidade e acesso ao aplicativo: uendel.batista@ifs.edu.br
+
 Nesta primeira versão o aplicativo conta com as seguintes funcionalidades:
 
 ### Cadastro e Alteração do PDI
